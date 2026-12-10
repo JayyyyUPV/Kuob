@@ -1,0 +1,15 @@
+# Local notes for the coding assistant
+CLAUDE.md
+
+# Python / editor files
+.venv/
+__pycache__/
+.vscode/
+
+# Recorded webcam clips (large + show my face); keep only the extracted numbers
+recordings/*
+!recordings/features.csv
+
+# Not mine / not used by the app
+*.pdf
+YourBack.mp3
